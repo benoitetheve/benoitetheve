@@ -1,6 +1,6 @@
 # Salut, moi c'est Benoît 👋
 
-Je montre en vidéo ce qu'on peut faire avec Claude et l'IA.
+just building things
 
 [![Instagram](https://img.shields.io/badge/Instagram-@benoitetheve-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/benoitetheve/)
 [![TikTok](https://img.shields.io/badge/TikTok-@benoitetheve-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@benoitetheve)
