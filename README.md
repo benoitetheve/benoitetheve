@@ -12,4 +12,4 @@ Ton année avec Claude, façon Wrapped : tes heures, tes messages, tes gros mots
 
 👉 **[github.com/benoitetheve/claude-wrapped](https://github.com/benoitetheve/claude-wrapped)**
 
-<a href="https://github.com/benoitetheve/claude-wrapped"><img src="https://raw.githubusercontent.com/benoitetheve/claude-wrapped/main/docs/carte-exemple.png" width="260" alt="Ma carte Claude Wrapped : Le Crameur de tokens"></a>
+<a href="https://github.com/benoitetheve/claude-wrapped"><img src="https://raw.githubusercontent.com/benoitetheve/claude-wrapped/main/docs/carte-exemple.png?v=2" width="260" alt="Ma carte Claude Wrapped : Le Crameur de tokens"></a>
