@@ -5,6 +5,7 @@ just building things
 [![Instagram](https://img.shields.io/badge/Instagram-@benoitetheve-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/benoitetheve/)
 [![TikTok](https://img.shields.io/badge/TikTok-@benoitetheve-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@benoitetheve)
 [![YouTube](https://img.shields.io/badge/YouTube-@benoitetheve-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@benoitetheve)
+[![X](https://img.shields.io/badge/X-@benoitetheve-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/benoitetheve)
 
 ## 🎁 Claude Wrapped
 
